@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cerita perjalanan seorang mahasiswa Teknik Informatika dalam mengenal pemrograman dan dunia teknologi." />
+  <title>From Zero to Code — Perjalanan Saya Mengenal Dunia Teknologi</title>
+  <style>
+    :root { --bg:#fbf7ed; --panel:#fffdf7; --text:#342d20; --muted:#82765f; --blue:#b78318; --purple:#d9a928; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    a { color:inherit; text-decoration:none; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:auto; padding:22px 26px; }
+    .logo { font-weight:800; letter-spacing:.5px; }
+    .logo span { color:var(--blue); }
+    nav { display:flex; gap:24px; color:var(--muted); font-size:.92rem; }
+    nav a:hover { color:var(--blue); }
+    .hero { max-width:1100px; margin:34px auto 70px; padding:75px 26px 65px; position:relative; overflow:hidden; }
+    .hero:before { content:""; position:absolute; width:360px; height:360px; right:5%; top:-90px; background:radial-gradient(circle,rgba(231,190,83,.28),transparent 68%); pointer-events:none; }
+    .eyebrow { color:var(--blue); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
+    h1 { max-width:800px; font-size:clamp(2.6rem,7vw,5.4rem); line-height:1.08; letter-spacing:-2px; margin:20px 0; }
+    h1 span { background:linear-gradient(90deg,#b78318,#e0b943); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .hero p { max-width:650px; color:var(--muted); font-size:1.12rem; }
+    .meta { margin-top:28px; color:#91856d; font-size:.9rem; }
+    .student-profile { max-width:1048px; margin:-38px auto 58px; padding:20px 24px; display:flex; flex-wrap:wrap; gap:14px 34px; background:#fffdf7; border:1px solid #eadfc6; border-radius:15px; box-shadow:0 10px 30px rgba(110,82,25,.05); }
+    .student-profile div { display:flex; flex-direction:column; }
+    .student-profile small { color:#91856d; text-transform:uppercase; letter-spacing:1px; font-size:.68rem; font-weight:700; }
+    .student-profile strong { color:#554522; font-size:.96rem; }
+    .button { display:inline-block; margin-top:24px; padding:11px 19px; border-radius:9px; background:linear-gradient(100deg,#c18a1b,#e0b943); color:#33270d; font-weight:700; }
+    main { max-width:1100px; margin:auto; padding:0 26px 80px; }
+    .layout { display:grid; grid-template-columns:minmax(0,2fr) minmax(230px, .85fr); gap:48px; align-items:start; }
+    article { background:var(--panel); border:1px solid #eadfc6; border-radius:18px; padding:clamp(24px,5vw,48px); }
+    article h2 { font-size:1.65rem; margin:36px 0 10px; letter-spacing:-.5px; }
+    article h2:first-child { margin-top:0; }
+    article p { color:#5f5543; margin:0 0 17px; }
+    .highlight { color:var(--blue); font-weight:650; }
+    .quote { margin:28px 0; padding:20px 22px; border-left:3px solid var(--purple); background:#f7efd9; border-radius:0 12px 12px 0; color:#554522; font-size:1.08rem; }
+    aside { position:sticky; top:25px; }
+    .side-card { background:var(--panel); border:1px solid #eadfc6; border-radius:16px; padding:22px; margin-bottom:18px; }
+    .side-card h3 { margin:0 0 12px; font-size:1rem; }
+    .side-card p, .side-card li { color:var(--muted); font-size:.9rem; }
+    .side-card ul { padding-left:19px; margin:0; }
+    .tag { display:inline-block; padding:5px 10px; margin:4px 3px 0 0; border-radius:20px; background:#f3e8c9; color:#806017; font-size:.78rem; }
+    .timeline { display:grid; gap:12px; margin-top:20px; }
+    .step { display:flex; gap:13px; align-items:flex-start; }
+    .dot { flex:0 0 10px; height:10px; border-radius:50%; background:var(--blue); margin-top:9px; box-shadow:0 0 14px #d9a92866; }
+    .step strong { display:block; color:var(--text); }
+    .step span { color:var(--muted); font-size:.88rem; }
+    footer { border-top:1px solid #eadfc6; text-align:center; padding:28px 20px; color:#91856d; font-size:.88rem; }
+    @media(max-width:760px) { .topbar { align-items:flex-start; gap:15px; flex-direction:column; } nav { gap:16px; flex-wrap:wrap; } .hero { margin-top:10px; padding-top:48px; } .layout { grid-template-columns:1fr; gap:22px; } aside { position:static; } }
+  </style>
+</head>
+<body>
+  <header class="topbar" id="beranda">
+    <a class="logo" href="#beranda">my<span>dev</span>journey.</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#cerita">Cerita</a>
+      <a href="#perjalanan">Perjalanan</a>
+      <a href="#refleksi">Refleksi</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">A Student's Learning Journey</div>
+    <h1>From Zero <span>to Code.</span></h1>
+    <p>Perjalanan saya sebagai mahasiswa Teknik Informatika dalam mengenal dunia pemrograman, menghadapi kebingungan, dan perlahan menemukan hal yang membuat saya bersemangat untuk terus belajar.</p>
+    <div class="meta">Cerita pengalaman belajar · Teknik Informatika</div>
+    <a class="button" href="#cerita">Baca cerita saya ↓</a>
+  </section>
+
+  <section class="student-profile" aria-label="Identitas mahasiswa">
+    <div><small>Nama</small><strong>Hilwa Kazhimah Khairunnisa</strong></div>
+    <div><small>NIM</small><strong>23552011399</strong></div>
+    <div><small>Kelas</small><strong>TIF K 23B</strong></div>
+  </section>
+
+  <main>
+    <div class="layout">
+      <article id="cerita">
+        <h2>Berawal dari Tidak Tahu Apa-Apa</h2>
+        <p>Ketika pertama kali memulai perkuliahan di jurusan Teknik Informatika, saya merasa dunia teknologi masih sangat asing. Saya belum benar-benar memahami bagaimana sebuah program dibuat, bagaimana komputer menjalankan perintah, atau bagaimana sebuah aplikasi bisa bekerja. Istilah-istilah pemrograman terdengar baru dan terkadang cukup membingungkan.</p>
+        <p>Namun, dari situlah perjalanan belajar saya dimulai. Saya menyadari bahwa untuk memahami dunia teknologi, saya harus berani mencoba, bertanya, dan tidak takut melakukan kesalahan.</p>
+
+        <h2>Mengenal Bahasa Pemrograman Satu per Satu</h2>
+        <p>Di semester awal, saya mulai diperkenalkan dengan bahasa pemrograman <span class="highlight">C++</span>. Saat itu, saya belajar memahami dasar-dasar coding, seperti variabel, tipe data, percabangan, perulangan, hingga fungsi. Awalnya, menulis kode sederhana saja bisa terasa sulit. Terkadang program tidak berjalan sesuai harapan hanya karena satu kesalahan kecil.</p>
+        <p>Memasuki semester berikutnya, materi yang dipelajari semakin beragam. Saya mulai mengenal bahasa dan teknologi lain, seperti <span class="highlight">Java</span> dan <span class="highlight">JavaScript</span>, serta berbagai materi teknologi informasi lainnya. Setiap bahasa memiliki aturan dan cara kerja yang berbeda. Proses ini membuat saya memahami bahwa belajar pemrograman bukan hanya menghafal sintaks, tetapi juga melatih logika dan kemampuan memecahkan masalah.</p>
+        <div class="quote">“Saya mungkin belum langsung memahami semuanya, tetapi setiap kesalahan dan setiap percobaan memberi saya kesempatan untuk belajar lebih banyak.”</div>
+
+        <h2>Bagian yang Paling Menarik: Membangun Sesuatu</h2>
+        <p>Dari berbagai materi yang saya pelajari, salah satu hal yang paling menarik bagi saya adalah membuat aplikasi, terutama aplikasi berbasis web. Ada rasa senang tersendiri ketika melihat hasil dari kode yang sebelumnya hanya berupa baris-baris teks, kemudian berubah menjadi tampilan website yang bisa dibuka dan digunakan.</p>
+        <p>Saya juga tertarik dengan proses ketika sebuah proyek bisa dipublikasikan ke web sehingga orang lain dapat melihat atau mengakses hasilnya. Bagi saya, pengalaman tersebut terasa menyenangkan karena saya tidak hanya mempelajari teori, tetapi juga bisa menghasilkan sesuatu yang nyata.</p>
+
+        <h2>Belajar Tidak Berhenti di Ruang Kelas</h2>
+        <p>Saya menyadari bahwa waktu belajar di kelas terkadang belum cukup untuk membuat saya benar-benar memahami suatu materi. Karena itu, saya mencoba belajar kembali di luar jam kuliah. Salah satu bantuan yang saya gunakan adalah <span class="highlight">ChatGPT</span>, terutama ketika ada konsep atau potongan kode yang belum saya pahami.</p>
+        <p>Dengan bantuan tersebut, saya bisa meminta penjelasan ulang, mencari tahu penyebab error, atau memahami langkah-langkah dalam menyelesaikan suatu permasalahan coding. Saya tetap perlu mencoba dan mempraktikkannya sendiri, karena membaca penjelasan saja tidak selalu membuat saya langsung mengerti.</p>
+
+        <h2>Tantangan yang Masih Saya Hadapi</h2>
+        <p>Sejujurnya, sampai sekarang saya masih sering mengalami kesulitan ketika berhadapan dengan persoalan coding. Ada kalanya saya membutuhkan waktu cukup lama untuk memahami instruksi, menemukan letak kesalahan, atau menentukan cara terbaik untuk menyelesaikan suatu masalah.</p>
+        <p>Namun, saya belajar bahwa kesulitan tersebut merupakan bagian dari proses. Saya tidak harus langsung mahir dalam segala hal. Yang terpenting adalah tetap berusaha, mengulang materi yang belum dipahami, mencari referensi, dan terus berlatih.</p>
+
+        <h2 id="refleksi">Terus Belajar dan Berkembang</h2>
+        <p>Perjalanan saya di Teknik Informatika masih panjang. Dari yang awalnya tidak memahami apa-apa, sekarang saya mulai mengenal berbagai bahasa pemrograman dan mendapatkan pengalaman membuat proyek teknologi. Walaupun masih banyak hal yang harus dipelajari, saya merasa semakin tertarik untuk mengeksplorasi dunia teknologi.</p>
+        <p>Ke depannya, saya ingin terus meningkatkan kemampuan coding, mencoba berbagai teknologi baru, dan mengembangkan lebih banyak proyek yang bisa bermanfaat. Saya percaya bahwa kemampuan tidak terbentuk dalam satu malam, melainkan melalui proses belajar yang konsisten.</p>
+        <p>Jika ada satu hal yang saya pelajari dari perjalanan ini, yaitu <span class="highlight">tidak masalah memulai dari nol, selama kita tidak berhenti mencoba.</span></p>
+      </article>
+
+      <aside id="perjalanan">
+        <div class="side-card">
+          <h3>Perjalanan Belajar</h3>
+          <div class="timeline">
+            <div class="step"><i class="dot"></i><div><strong>Awal perkuliahan</strong><span>Mulai mengenal dasar pemrograman.</span></div></div>
+            <div class="step"><i class="dot"></i><div><strong>C++</strong><span>Belajar logika dan struktur dasar program.</span></div></div>
+            <div class="step"><i class="dot"></i><div><strong>Java & JavaScript</strong><span>Mengenal bahasa pemrograman lainnya.</span></div></div>
+            <div class="step"><i class="dot"></i><div><strong>Pengembangan web</strong><span>Mulai menikmati proses membuat dan mempublikasikan proyek.</span></div></div>
+            <div class="step"><i class="dot"></i><div><strong>Belajar berkelanjutan</strong><span>Berlatih, mencari referensi, dan memperbaiki kesalahan.</span></div></div>
+          </div>
+        </div>
+        <div class="side-card">
+          <h3>Teknologi yang Dipelajari</h3>
+          <span class="tag">C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">Web Development</span><span class="tag">AI Assistant</span>
+        </div>
+        <div class="side-card">
+          <h3>Catatan Kecil</h3>
+          <p>Belajar coding adalah proses mencoba, gagal, memahami, lalu mencoba lagi. Tidak harus selalu cepat, yang penting terus berkembang.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer>© 2026 · My Dev Journey — Belajar, mencoba, dan terus berkembang.</footer>
+</body>
+</html>
